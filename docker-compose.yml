@@ -1,0 +1,15 @@
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    container_name: spots_db
+    environment:
+      POSTGRES_USER: spots
+      POSTGRES_PASSWORD: spots
+      POSTGRES_DB: spots
+    ports:
+      - "5432:5432"
+    volumes:
+      - spots_db_data:/var/lib/postgresql/data
+
+volumes:
+  spots_db_data:
