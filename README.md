@@ -353,4 +353,7 @@ This project intentionally prioritizes:
 
 ---
 
+## 🖼️ Application Screenshots
+
+![Application Screenshot](image1.png)
 
